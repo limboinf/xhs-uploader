@@ -1,0 +1,10 @@
+{
+  "name": "xhs-clipboard-uploader",
+  "version": "0.1.5",
+  "private": true,
+  "description": "Chrome extension for uploading clipboard images to Xiaohongshu Creator Center.",
+  "scripts": {
+    "check": "node --check src/content.js && node --test",
+    "test": "node --test"
+  }
+}
